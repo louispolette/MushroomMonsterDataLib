@@ -1,32 +1,33 @@
-Name: "Cheese Monster",
-Mechanic: "Click and drag him all the way down when you see or hear him in your office.",
-Tips: ["Listen for a goopy sound to know if he's in your office and on which side", "If you know from which side he's coming, you can stretch him before he's even visible"],
+Name: "Mushroom Monster",
+Mechanic: "A mushroom patroller will silently appear in your office, click it before it rings the alarm or close the doors to block her if you failed to do so",
 
-JumpscareSprite: #s("Jumpscare_CheeseMonster"),
-SalvageSprite: #s("CheeseMonster_SalvageLoc"),
-Tile: #s("Tile_CheeseMonster"),
+Tips: ["You can still block her with the doors after the alarm is triggered. Keep her out until she gives up", "The mushroom patroller does not make any noise when it appears, pay attention when flipping down the monitor", "If the alarm is triggered again, she will make more attempts to enter than the last time", "She will immediatly give up chase if blocked by laser doors"],
+
+JumpscareSprite: #s("Jumpscare_MushroomMonster"),
+SalvageSprite: #s("MushroomMonster_SalvageLoc"),
+Tile: #s("Tile_MushroomMonster"),
 
 Lethality: "Manageable",
 ScheduleType: 0,
-DefenseProcedure: ["Office", "Point & Click"],
-SalvageValue: 1200,
+DefenseProcedure: ["Office", "Point & Click", "Doors"],
+SalvageValue: 1700,
 
-Object: #o("CheeseMonster"),
+Object: #o("MushroomMonster"),
 
-ExtrasRender: #FB("CheeseMonster"),
-ExtrasDesc: ["One of the fellow members of the knockoff band, this cheese monstrosity came from a large batch of special cheese giving him a unique stretchy property, allowing him to stick to walls, carpet, and more! He usually follows the scent of cheese and devours it, this typically doesn't include people... He just really dislikes you...", "[iforgor]\nThe second character designed for this mod, originally his mechanic is that he would instantly show up in the office, but we changed that to a more fun gimmick of him slowly coming down from the celling. Another fun fact; his voice is based on the chocolate goop guy from The Amazing Digital Circus episode 2\n\n[LoulouPopo]\nHis jumpscare in Pizza Tower looks really funny to me like why does he look so flabbergasted lmao"],
+ExtrasRender: #FB("MushroomMonster"),
+ExtrasDesc: ["The leader of a Freddy's ripoff in some random tower. Far past her prime, she hates all sorts of sounds like her alarm clock, old Italian men, and goblin screeching. hearing any of these sounds will instantly send her into a fury as she tries to destroy anything making the sound... Regardless if its actually the source of the sound...", "[iforgor]\nThe first animatronic finished, also with one of the more complex gimmicks, she was originally going to have a gimmick kind of like the Biddybabs where you had to click on something on the cameras, but Loulou suggested it would make more sense to use the alarm guys that are a core mechanic of the original Pizza Tower level (and he wasn't comfortable adding more stuff to the already crowded cameras)\n\n[LoulouPopo]\nI did not have much modding experience on any game prior to working on this mod, but as it turns out you really just have to see how a game does things and use that as a reference for your own mechanics! This one in particular reuses parts of Withered Freddy and Toy Chica. Design-wise, the idea was to make her a way stricter version of Toy Chica but with a lesser punishement if you take too long as you can still block her with the doors"],
 
 Voicelines: 
 {
-	Selection: #voc("Cheese_Selection"),
-	DeathQuips: [#voc("Cheese_Deathquip1"), #voc("Cheese_Deathquip2"), #voc("Cheese_Deathquip3"),],
-	Deathcoin: #voc("Cheese_Deathcoin")
+	Selection: #voc("Mushroom_Selection"),
+	DeathQuips: [#voc("Mushroom_Deathquip1"), #voc("Mushroom_Deathquip2"), #voc("Mushroom_Deathquip3"), #voc("Mushroom_Deathquip4"),],
+	Deathcoin: #voc("Mushroom_Deathcoin")
 },
 
 Scream: #sfx("JumpscarePizza"),
 
-Colors: ["Yellow"],
+Colors: ["Brown"],
 Debut: { Name: "Pizza Tower", Year: 2023 },
-VA: "Dansheno",
+VA: "Wojti",
 AnimatronicSet: "Pizza Tower",
 SalvageHeight: 32
