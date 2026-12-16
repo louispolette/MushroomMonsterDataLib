@@ -1,1 +1,1 @@
-[["You really should have tried not making a sound!", 0], ["My ears are sensitive", 4]]
+[["You really should have tried not making a sound!", 0], ["My ears are sensitive", 3.5]]
