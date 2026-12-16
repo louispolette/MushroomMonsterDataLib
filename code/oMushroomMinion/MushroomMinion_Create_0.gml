@@ -23,6 +23,7 @@ ScaleFactor = 1.25;
 image_xscale = ScaleFactor;
 image_yscale = ScaleFactor;
 image_index = 0;
+image_speed = 0
 DrawDepth = 100;
 
 AlarmSound = undefined;

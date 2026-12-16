@@ -33,7 +33,7 @@ CurrentPhase = "Wait";
 Direction = 1;
 Frame = SpawnFrame;
 
-if (global.AILevels[mushroom_id()] < 21)
+if (global.AILevels[ID] < 21)
 {
     MinionCooldown = MinionBaseCooldown;
 }
@@ -45,7 +45,7 @@ else
 SpawnedMinion = undefined;
 
 //Create limbs
-ArmFront = instance_create_layer(-300, -300, "Behind_Wall", oOfficeSprite);
+Arm = instance_create_layer(-300, -300, "Behind_Wall", oOfficeSprite);
 Head = instance_create_layer(-300, -300, "Behind_Wall", oOfficeSprite);
 Jaw = instance_create_layer(-300, -300, "Behind_Wall", oOfficeSprite);
 Torso = instance_create_layer(-300, -300, "Behind_Wall", oOfficeSprite);
@@ -66,7 +66,7 @@ SOUND_Step = skin_sound(sfxMetalFootstep, ID, "sq_step");
 SOUND_Blocked = skin_sound(sfxWitheredFreddyBlocked, ID, "sq_blocked");
 
 // Minion
-SPRITE_MinionWalker = skin_sprite(#s("MinionWalker"), ID, get_sprite_filenames(5, 8));
+SPRITE_MinionWalker = skin_sprite(#s("MinionWalker"), ID, get_sprite_filenames(5, 9));
 SOUND_MinionHit = skin_sound(#sfx("MinionHit"), ID, "sq_minionHit");
 SOUND_Alarm = skin_sound(#sfx("Alarm"), ID, "sq_alarm");
 
@@ -76,23 +76,23 @@ SOUND_Alarm = skin_sound(#sfx("Alarm"), ID, "sq_alarm");
 with (Arm)
 {
     DrawDepth = -6;
-    sprite_index = SPRITE_Arm;
+    sprite_index = other.SPRITE_Arm;
 }
 
 with (Jaw)
 {
     DrawDepth = -8;
-    sprite_index = SPRITE_Jaw;
+    sprite_index = other.SPRITE_Jaw;
 }
 
 with (Torso)
 {
     DrawDepth = -9;
-    sprite_index = SPRITE_Torso;
+    sprite_index = other.SPRITE_Torso;
 }
 
 with (Head)
 {
     DrawDepth = -7;
-    sprite_index = SPRITE_Head;
+    sprite_index = other.SPRITE_Head;
 }

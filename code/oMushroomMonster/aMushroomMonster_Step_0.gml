@@ -1,6 +1,6 @@
 /// IMPORT
 
-var AI = global.AILevels[ID];
+AI = global.AILevels[ID];
 IsRunning = DoneKnocks < ScheduledKnocks; // Keeps running while knock quota not reached
 
 // Wait phase : Minion Spawn is in cooldown
@@ -25,14 +25,14 @@ if (CurrentPhase == "WaitForCamDown")
     {
         if (!instance_exists(#o("MushroomMinion")) && irandom_range(1, 20) <= AI && MinionCooldown == 0)
         {
-            SpawnedMinion = instance_create_layer(0, 0, "InFrontOf_Wall", oMushroomMinion);
+            SpawnedMinion = instance_create_layer(0, 0, "InFrontOf_Wall", #o("MushroomMinion"));
             MinionCooldown = (AI < 21) ? MinionBaseCooldown : 0; // Guaranteed spawn on level SP
             CurrentPhase = "MinionInOffice";
             
             with (SpawnedMinion)
             {
                 Owner = other;
-                OwnerAI = AI;
+                OwnerAI = other.AI;
                 Direction = (irandom(1) == 1) ? 1 : -1; // Randomize walk direction
                 sprite_index = other.SPRITE_MinionWalker;
             }
