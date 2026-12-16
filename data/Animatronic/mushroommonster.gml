@@ -20,17 +20,10 @@ ExtrasDesc: ["The leader of a Freddy's ripoff in some random tower. Far past her
 
 Voicelines: 
 {
-	Selection: #voc("Cheese_Selection"),
-	DeathQuips: [#voc("Cheese_Deathquip1"), #voc("Cheese_Deathquip2"), #voc("Cheese_Deathquip3"),],
-	Deathcoin: #voc("Cheese_Deathcoin")
+	Selection: #voc("Mushroom_Selection"),
+	DeathQuips: [#voc("Mushroom_Deathquip1"), #voc("Mushroom_Deathquip2"), #voc("Mushroom_Deathquip3"), #voc("Mushroom_Deathquip4"),],
+	Deathcoin: #voc("Mushroom_Deathcoin")
 },
-
-//Voicelines: 
-//{
-//	Selection: #voc("Mushroom_Selection"),
-//	DeathQuips: [#voc("Mushroom_Deathquip1"), #voc("Mushroom_Deathquip2"), #voc("Mushroom_Deathquip3"), #voc("Mushroom_Deathquip4"),],
-//	Deathcoin: #voc("Mushroom_Deathcoin")
-//},
 
 Scream: #sfx("JumpscarePizza"),
 
