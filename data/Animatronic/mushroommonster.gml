@@ -4,7 +4,8 @@ Mechanic: "A mushroom patroller will silently appear in your office, click it be
 Tips: ["You can still block her with the doors after the alarm is triggered. Keep her out until she gives up", "The mushroom patroller does not make any noise when it appears, pay attention when flipping down the monitor", "If the alarm is triggered again, she will make more attempts to enter than the last time", "She will immediatly give up chase if blocked by laser doors"],
 
 JumpscareSprite: #s("Jumpscare_MushroomMonster"),
-SalvageSprite: #s("MushroomMonster_SalvageLoc"),
+SalvageSprite: #s("CheeseMonster_SalvageLoc"),
+//SalvageSprite: #s("MushroomMonster_SalvageLoc"),
 Tile: #s("Tile_MushroomMonster"),
 
 Lethality: "Manageable",
@@ -19,10 +20,17 @@ ExtrasDesc: ["The leader of a Freddy's ripoff in some random tower. Far past her
 
 Voicelines: 
 {
-	Selection: #voc("Mushroom_Selection"),
-	DeathQuips: [#voc("Mushroom_Deathquip1"), #voc("Mushroom_Deathquip2"), #voc("Mushroom_Deathquip3"), #voc("Mushroom_Deathquip4"),],
-	Deathcoin: #voc("Mushroom_Deathcoin")
+	Selection: #voc("Cheese_Selection"),
+	DeathQuips: [#voc("Cheese_Deathquip1"), #voc("Cheese_Deathquip2"), #voc("Cheese_Deathquip3"),],
+	Deathcoin: #voc("Cheese_Deathcoin")
 },
+
+//Voicelines: 
+//{
+//	Selection: #voc("Mushroom_Selection"),
+//	DeathQuips: [#voc("Mushroom_Deathquip1"), #voc("Mushroom_Deathquip2"), #voc("Mushroom_Deathquip3"), #voc("Mushroom_Deathquip4"),],
+//	Deathcoin: #voc("Mushroom_Deathcoin")
+//},
 
 Scream: #sfx("JumpscarePizza"),
 
