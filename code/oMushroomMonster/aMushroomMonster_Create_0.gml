@@ -58,10 +58,10 @@ dbg_slider(ref_create(self, "Frame"), 0, 1200);
 // Get sprite & sounds
 
 // Toppin Monster
-SPRITE_Head = skin_sprite(s#("MushroomMonster_Head"), ID, "sprite_01.png");
-SPRITE_Jaw = skin_sprite(s#("MushroomMonster_Jaw"), ID, "sprite_02.png");
-SPRITE_Torso = skin_sprite(s#("MushroomMonster_Torso"), ID, "sprite_03.png");
-SPRITE_Arm = skin_sprite(s#("MushroomMonster_Arm"), ID, "sprite_04.png");
+SPRITE_Head = skin_sprite(#s("MushroomMonster_Head"), ID, "sprite_01.png");
+SPRITE_Jaw = skin_sprite(#s("MushroomMonster_Jaw"), ID, "sprite_02.png");
+SPRITE_Torso = skin_sprite(#s("MushroomMonster_Torso"), ID, "sprite_03.png");
+SPRITE_Arm = skin_sprite(#s("MushroomMonster_Arm"), ID, "sprite_04.png");
 SOUND_Step = skin_sound(sfxMetalFootstep, ID, "sq_step");
 SOUND_Blocked = skin_sound(sfxWitheredFreddyBlocked, ID, "sq_blocked");
 

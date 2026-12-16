@@ -3,6 +3,8 @@ Mechanic: "A mushroom patroller will silently appear in your office, click it be
 
 Tips: ["You can still block her with the doors after the alarm is triggered. Keep her out until she gives up", "The mushroom patroller does not make any noise when it appears, pay attention when flipping down the monitor", "If the alarm is triggered again, she will make more attempts to enter than the last time", "She will immediatly give up chase if blocked by laser doors"],
 
+Tags: ["HasSP"],
+
 JumpscareSprite: #s("Jumpscare_MushroomMonster"),
 SalvageSprite: #s("MushroomMonster_SalvageLoc"),
 Tile: #s("Tile_MushroomMonster"),
