@@ -23,7 +23,7 @@ JumpscareTemplate:
 	JumpSide: -1,
 	JumpSideVertical: -1
 },
-
+JumpscareCount: 2,
 
 Voicelines: 
 {
