@@ -52,8 +52,8 @@ Torso = instance_create_layer(-300, -300, "Behind_Wall", oOfficeSprite);
 ArmBack = instance_create_layer(-300, -300, "Behind_Wall", oOfficeSprite);
 
 // Debugging
-dbg_view("MushroomDebug", true);
-dbg_slider(ref_create(self, "Frame"), 0, 1200);
+//dbg_view("MushroomDebug", true);
+//dbg_slider(ref_create(self, "Frame"), 0, 1200);
 
 // Get sprite & sounds
 
