@@ -1,3 +1,7 @@
 {
-	
+	"MinionWalker": "bottomcenter",
+	"MushroomMonster_Head": [ 15, 62 ],
+	"MushroomMonster_Arm": [ 49, 107 ],
+	"MushroomMonster_Jaw": [ 12, 42 ],
+	"MushroomMonster_Torso": [ 56, 62 ]
 }
