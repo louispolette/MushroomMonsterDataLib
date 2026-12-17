@@ -88,7 +88,7 @@ if (CurrentPhase == "AlarmOn")
                 Direction *= -1; // Flip direction
 
                 // Reset timers
-                Delay = AutoBlock ? BaseDoorDelay / 2 : BaseDoorDelay;
+                Delay = Autoblock ? BaseDoorDelay / 2 : BaseDoorDelay;
                 KillTimer = 0;
                 DoorTimer = 0;
                 StepTimer = 40;

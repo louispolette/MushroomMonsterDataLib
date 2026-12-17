@@ -1,6 +1,6 @@
 /// IMPORT
 
-instance_destroy(ArmFront);
+instance_destroy(Arm);
 instance_destroy(Head);
 instance_destroy(Jaw);
 instance_destroy(Torso);
